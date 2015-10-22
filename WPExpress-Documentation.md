@@ -2,7 +2,7 @@
 
 Some how you managed to find this little library and you want to take it for a ride. I hope you like what you find out here. 
 
-##Why another Abstraction Layer for WordPress?
+###Why another Abstraction Layer for WordPress?
 
 **WordPress** is awesome. It powers 20% of the websites in the world and is probably the best known CMS. The community is huge and you can get support in a variety of places. 
 
