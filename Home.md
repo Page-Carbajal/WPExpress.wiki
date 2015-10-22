@@ -33,10 +33,13 @@ WPExpress is made with love and dedication in Cancun, Mexico by [Page Carbajal](
 
 1. [How to Install]()
     - Dependencies
-2. [The Query class]()
-3. [The Post class]()
-4. [Create a Custom Post]()
-5. [Create a Settings Page]()
-6. [Create a Dashboard Widget]()
+2. [The Query class](https://github.com/Page-Carbajal/WPExpress/wiki/The-Query-Class)
+    - [Custom Post Type Query](https://github.com/Page-Carbajal/WPExpress/wiki/The-Query-Class)
+3. [The Post class](https://github.com/Page-Carbajal/WPExpress/wiki/The-Post-Class)
+    - [Create a Custom Post](https://github.com/Page-Carbajal/WPExpress/wiki/The-Post-Class)
+5. [The SettingsPage Class](https://github.com/Page-Carbajal/WPExpress/wiki/The-SettingPage-Class)
+    - [Create a Settings Page](https://github.com/Page-Carbajal/WPExpress/wiki/The-SettingPage-Class)
+6. [The Dashboard Widget](https://github.com/Page-Carbajal/WPExpress/wiki/The-DashboardWidget-Class)
+    - [Create a Dashboard Widget](https://github.com/Page-Carbajal/WPExpress/wiki/The-DashboardWidget-Class)
 
-####Revision 1
+***Revision 1***
