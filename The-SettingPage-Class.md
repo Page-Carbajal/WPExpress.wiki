@@ -11,9 +11,7 @@ Once you have WPExpress in your codebase you can use the **SettingsPage** class 
 
 namespace MyNamesPaceHere;
 
-
 use WPExpress\Abstractions\SettingsPage;
-use WPExpress\UI\HTML\Tags;
 
 class OptionsPage extends SettingsPage
 {
@@ -52,4 +50,8 @@ class OptionsPage extends SettingsPage
 }
 ```
 
-***Revision 1***
+**Note**Rather than creating new examples, I will try to compare our code to the WordPress codex. So You can see for yourself it this library makes sense. 
+
+https://codex.wordpress.org/Creating_Options_Pages
+
+***Revision 2***
