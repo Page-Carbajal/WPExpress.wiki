@@ -6,52 +6,44 @@ Once you have WPExpress in your codebase you can use the **SettingsPage** class 
 <?php
 /**
  * Developer: Page Carbajal (https://github.com/Page-Carbajal)
- * Date: Octubre 21 2015, 1:42 PM
+ * Date: October 21 2015, 1:42 PM
  */
 
-namespace MyNamesPaceHere;
+namespace MyNamespace;
 
 use WPExpress\Abstractions\SettingsPage;
 
-class OptionsPage extends SettingsPage
+class MyOptions extends SettingsPage
 {
 
     public function __construct()
     {
-        // Invoke the paren constructor
-        parent::__construct( 'My Page Title', 'manage_options' );
-        $this->registerPage()->registerCustomFields();
+        parent::__construct( __('My Options', 'mytextdomain'), 'manage_options', 'my-options' );
+
+        $description = __( 'A small description.', 'mytextdomain' );
+        $this->addMyFields()
+             ->setPageDescription($description)
+             ->setPageTitle(__('Email Tool', 'mytextdomain'))
+             ->registerPage('options');
+
     }
 
-
-    private function registerCustomFields()
+    public function addMyFields()
     {
-        // API URL
-        $this->addOptionField(
-            Tags::textField('apiEndPoint',
-                array(
-                    'class' => 'form-control',
-                    'value' => 'http://mysite.com/endpoint',
-                    'labelText' => 'API URL'
-                ) ) );
-
-        // API Key
-        $this->addOptionField(
-            Tags::textField('apiSecretKey',
-                array(
-                    'class' => 'form-control',
-                    'value' => '##$212238889SRTH!*%%BDF$@',
-                    'labelText' => 'API Key'
-                ) ) );
-
-        return $this;
+        $atts = array( 'style' => 'min-width: 400px;', 'readonly' => false );
+        $this->registerMetaField( 'idNumber', __( 'ID Number', 'mytextdomain' ), 'text', '', $atts );
+        $this->registerMetaField( 'title', __( 'Title', 'mytextdomain' ), 'text', '', $atts );
     }
 
 }
+
+// On your Setup File
+//// Register the Page
+$options = new MyOptions();
+//// Retrieve option values
+$options->getValue('title');
+
 ```
 
-**Note**Rather than creating new examples, I will try to compare our code to the WordPress codex. So You can see for yourself it this library makes sense. 
+https://codex.wordpress.org/Creating_Options_Pages#Example_.232
 
-https://codex.wordpress.org/Creating_Options_Pages
-
-***Revision 2***
