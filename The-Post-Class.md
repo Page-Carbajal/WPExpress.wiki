@@ -9,11 +9,9 @@ final class Service extends Post
     public function __construct($bean = null)
     {
         parent::__construct($bean);
-        
         // _x, __ and _e are WordPress specific translation functions.
-        $translatedPostType = _x( 'service' ,'Post Type Service Declaration', 'text-domain');
-        $this->postType = sanitize_title( $translatedPostType );
-        $this->postSlug = sanitize_title( _x( 'service' ,'Service Slug Declaration', 'text-domain') ); // Uses postType value by default
+        $this->postType = 'service';
+        $this->postSlug = sanitize_title( _x( 'service' ,'Service Slug Declaration', 'my-text-domain') ); // Uses postType value by default
   
 //        TODO: Develop addFieldMethod      
 //        $this->addField( 
