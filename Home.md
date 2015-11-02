@@ -2,7 +2,7 @@
 
 Some how you managed to find this little library and you want to take it for a ride. I hope you like what you find out here. 
 
-1. [How to Install](https://github.com/Page-Carbajal/WPExpress/wiki/Home/#how-to-install)
+1. [How to Install](https://github.com/Page-Carbajal/WPExpress/wiki#how-to-install)
 2. [The Query class](https://github.com/Page-Carbajal/WPExpress/wiki/The-Query-Class)
     - [Custom Post Type Query](https://github.com/Page-Carbajal/WPExpress/wiki/The-Query-Class)
 3. [The Post class](https://github.com/Page-Carbajal/WPExpress/wiki/The-Post-Class)
@@ -58,5 +58,3 @@ WPExpress is made with love and dedication in Cancun, Mexico by [Page Carbajal](
 
 ##Contents
 
-
-***Revision 4***
