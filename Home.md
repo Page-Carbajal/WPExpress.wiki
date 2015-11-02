@@ -29,6 +29,10 @@ Clone the repository to your **vendors** directory and add the following lines t
     ],
 ```
 
+CD to the root of your project and type `composer update; composer dump-autoload -o;` then hit enter. 
+
+You are ready to use WPExpress
+
 ##Why another Abstraction Layer for WordPress?
 
 **WordPress** is awesome. It powers 20% of the websites in the world and is probably the best known CMS. The community is huge and you can get support in a variety of places. 
