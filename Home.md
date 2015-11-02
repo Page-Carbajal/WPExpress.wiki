@@ -2,7 +2,34 @@
 
 Some how you managed to find this little library and you want to take it for a ride. I hope you like what you find out here. 
 
-###Why another Abstraction Layer for WordPress?
+1. [How to Install](https://github.com/Page-Carbajal/WPExpress/wiki/Home/#how-to-install)
+2. [The Query class](https://github.com/Page-Carbajal/WPExpress/wiki/The-Query-Class)
+    - [Custom Post Type Query](https://github.com/Page-Carbajal/WPExpress/wiki/The-Query-Class)
+3. [The Post class](https://github.com/Page-Carbajal/WPExpress/wiki/The-Post-Class)
+    - [Create a Custom Post](https://github.com/Page-Carbajal/WPExpress/wiki/The-Post-Class)
+5. [The SettingsPage Class](https://github.com/Page-Carbajal/WPExpress/wiki/The-SettingPage-Class)
+    - [Create a Settings Page](https://github.com/Page-Carbajal/WPExpress/wiki/The-SettingPage-Class)
+6. [The Dashboard Widget](https://github.com/Page-Carbajal/WPExpress/wiki/The-DashboardWidget-Class)
+    - [Create a Dashboard Widget](https://github.com/Page-Carbajal/WPExpress/wiki/The-DashboardWidget-Class)
+
+
+##How to Install
+
+Clone the repository to your **vendors** directory and add the following lines to your composer JSON
+
+```javascript
+    "require": {
+        "page-carbajal/wpexpress": "dev-master"
+    },
+    "repositories": [
+        {
+            "type": "git",
+            "url": "https://github.com/Page-Carbajal/WPExpress.git"
+        }
+    ],
+```
+
+##Why another Abstraction Layer for WordPress?
 
 **WordPress** is awesome. It powers 20% of the websites in the world and is probably the best known CMS. The community is huge and you can get support in a variety of places. 
 
@@ -31,15 +58,5 @@ WPExpress is made with love and dedication in Cancun, Mexico by [Page Carbajal](
 
 ##Contents
 
-1. [How to Install]()
-    - Dependencies
-2. [The Query class](https://github.com/Page-Carbajal/WPExpress/wiki/The-Query-Class)
-    - [Custom Post Type Query](https://github.com/Page-Carbajal/WPExpress/wiki/The-Query-Class)
-3. [The Post class](https://github.com/Page-Carbajal/WPExpress/wiki/The-Post-Class)
-    - [Create a Custom Post](https://github.com/Page-Carbajal/WPExpress/wiki/The-Post-Class)
-5. [The SettingsPage Class](https://github.com/Page-Carbajal/WPExpress/wiki/The-SettingPage-Class)
-    - [Create a Settings Page](https://github.com/Page-Carbajal/WPExpress/wiki/The-SettingPage-Class)
-6. [The Dashboard Widget](https://github.com/Page-Carbajal/WPExpress/wiki/The-DashboardWidget-Class)
-    - [Create a Dashboard Widget](https://github.com/Page-Carbajal/WPExpress/wiki/The-DashboardWidget-Class)
 
-***Revision 1***
+***Revision 4***
