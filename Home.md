@@ -9,10 +9,14 @@ Some how you managed to find this little library and you want to take it for a r
     - [Custom Post Type Query](https://github.com/Page-Carbajal/WPExpress/wiki/The-Query-Class)
 3. [The Post class](https://github.com/Page-Carbajal/WPExpress/wiki/The-Post-Class)
     - [Create a Custom Post](https://github.com/Page-Carbajal/WPExpress/wiki/The-Post-Class)
+    - TODO: Deprecate this class. To be replaced with BaseCustomPostTypeClass
 5. [The SettingsPage Class](https://github.com/Page-Carbajal/WPExpress/wiki/The-SettingPage-Class)
     - [Create a Settings Page](https://github.com/Page-Carbajal/WPExpress/wiki/The-SettingPage-Class)
+    - ***Note***: This class will be renamed to BaseSettingsPage
 6. [The Dashboard Widget](https://github.com/Page-Carbajal/WPExpress/wiki/The-DashboardWidget-Class)
     - [Create a Dashboard Widget](https://github.com/Page-Carbajal/WPExpress/wiki/The-DashboardWidget-Class)
+7. The BaseAPI class
+    - To Be Developed
 
 
 ##How to Install
