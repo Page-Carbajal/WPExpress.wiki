@@ -6,26 +6,26 @@ Some how you managed to find this little project and you want to take it for a r
 
 0. [How to Install](https://github.com/Page-Carbajal/WPExpress/wiki#how-to-install)
 1. **WPExpress/Query** Database Abstractions
-    - [Query](https://github.com/Page-Carbajal/WPExpress/wiki/The-Query-Class)
-    - [Taxonomy](#)  **Under Development**
+    - [Query](https://github.com/Page-Carbajal/WPExpress/wiki/Query)
+    - [Taxonomy](https://github.com/Page-Carbajal/WPExpress/wiki/Taxonomy)
     - [User](#)  **Under Development**
     - [UserRole](#)  **Under Development**
     - [Transient](#)  **Under Development**
 2. **WPExpress/UI** Mustache and Twig Implementation
-    - [RenderEngine](#) **Under Development**
-    - [HTML/Tags](#) **Under Development**
+    - [RenderEngine](#) **No Docs :( **
+    - [HTML/Tags](#) **No Docs :( **
 3. **WPExpress** The Framework
     - [Post and Page](https://github.com/Page-Carbajal/WPExpress/wiki/The-Post-Class) ***Outdated documentation***
     - [Admin/BaseSettingsPage](https://github.com/Page-Carbajal/WPExpress/wiki/The-SettingPage-Class) ***Outdated documentation***
     - [Admin/BaseMetaBox](#)  **Under Development**
     - [API/BaseAPI](#)  **Under Development**
-    - [Model/BaseModel](#) ***Outdated documentation***
-    - [Model/BaseTaxonomy](#) ***Outdated documentation***
+    - [Model/BaseModel](#) **No Docs :( **
+    - [Model/BaseTaxonomy](#) **No Docs :( **
     - [Model/BaseUser](#) **Under Development**
     - [Model/BaseUserRole](#) **Under Development**
 4. Samples
     - [Create a Custom Post Type](https://github.com/Page-Carbajal/WPExpress/wiki/The-Post-Class) **Under Development**
-    - [Create a WordPress Settings Page]() **Under Development**
+    - [Create a WordPress Settings Page](#) **Under Development**
     - [Create a Dashboard Widget](#) **Under Development**
     - [Using Mustache with WordPress](#) **Under Development**
     - [Using Twig with WordPress](#) **Under Development**
