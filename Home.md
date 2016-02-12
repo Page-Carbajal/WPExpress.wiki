@@ -1,6 +1,6 @@
 ##Welcome to the WPExpress wiki!
 
-Some how you managed to find this little library and you want to take it for a ride. I hope you like what you find out here. 
+Some how you managed to find this little project and you want to take it for a ride. First of all thank you for your interest, I hope you like what you find here.. 
 
 ##Contents
 
@@ -21,49 +21,53 @@ Some how you managed to find this little library and you want to take it for a r
 
 ##How to Install
 
-Clone the repository to your **vendors** directory and add the following lines to your composer JSON
+###Using composer
 
-```javascript
-    "require": {
-        "page-carbajal/wpexpress": "dev-master"
-    },
-    "repositories": [
-        {
-            "type": "git",
-            "url": "https://github.com/Page-Carbajal/WPExpress.git"
-        }
-    ],
+If you already have a composer enabled project just run this command from your terminal.
+
+```bash
+php composer.phar require page-carbajal/wpexpress
 ```
 
-CD to the root of your project and type `composer update; composer dump-autoload -o;` then hit enter. 
+The previous command will download the latest version of [WPExpress](https://github.com/Page-Carbajal/WPExpress) to your vendor directory.
 
-You are ready to use WPExpress
+Remember to run the `composer dump-autoload -o` command to update your classmap.
 
-##Why another Abstraction Layer for WordPress?
+You are ready to use **WPExpress**
+
+##Why another WordPress Framework?
 
 **WordPress** is awesome. It powers 20% of the websites in the world and is probably the best known CMS. The community is huge and you can get support in a variety of places. 
 
-I know a lot of naysayers will cite all of the platform faults and problems. We all know bad code exists. It exists in the core, in the plugins, in the themes. And this is in part because of the platform, because of the language, but it is mostly because there are not so many developer tools as there are user tools. 
+I know a lot of naysayers will cite all of the platform faults and problems. We all know bad code exists. It exists in the core, in the plugins, in the themes. And this is in part because of the platform, because of the language, but it is mostly because there are not many developer tools available.
 
-This is a tool for developers. It allows you to add common functionality to your themes and plugins within your own code. This is not a plugin and is not intended to be used as one. There are many great plugins out there if what you want is a UI to run this tasks. 
+**This is a tool for developers**
 
-WPExpress provides a set of Abstractions to help you get rid of the mundane and focus on the significant code.
+WPExpress allows you to add common functionality to your themes and plugins within your own code. This project is not a plugin and is not intended to be used as one. 
 
-- WPQuery abstraction
-- Custom Post Type abstraction
-- Settings Page abstraction
-- Dashboard Widget Abstraction
+There are many great plugins and Frameworks out there if what you want is a UI to run customisation tasks.
 
-The Query class will allow you to run queries in an ORM like fashion. No more worries about what the current loop is. 
+**WPExpress** provides a set of Abstractions to help you get rid of the repetitive code and focus on the significant code.
 
-The Custom Post Type abstraction will allow you to create CPTs and fields with ease. It manages validation and storage, and a handler to get the field values. 
+I have learned a lot from several open source projects like [Symfony](https://github.com/symfony/symfony), [Laravel](https://github.com/laravel/laravel), [Grails](https://github.com/grails), [Mustache](https://github.com/bobthecow/mustache.php) and many more.
 
-The Settings Page abstraction will allow you to create a Settings Page and manage the data. 
+This Frameworks and tools allow me to develop beautiful code faster. They help use separate concerns, and create maintainable code. 
 
-The Dashboard Widget abstraction. Well you can guess. 
+###WPExpress is a subset of components
 
-There's a lot of future in the language above because this project is currently under development. So stay tuned for updates.
+- [WPExpress/Query](https://github.com/Page-Carbajal/WPExpress-Query)
 
-WPExpress is made with love and dedication in Cancun, Mexico by [Page Carbajal](http://pagecarbajal.com)
+    WPExpress Query is an abstraction of WP_Query and Taxonomy to simplify the CRUD and search operations of Posts, Pages, Custom Post Types and Taxonomies
 
+- [WPExpress/UI](https://github.com/Page-Carbajal/WPExpress-UI)
+
+    WPExpress/UI makes it a breeze to implement moustache and twig templating engines into your projects. It also provides a small HTML tags class to build forms and fields
+
+- [WPExpress](https://github.com/Page-Carbajal/WPExpress)
+
+    Finally, the Framework itself. It is a project that will empower you to build Custom Post Types, Settings Pages, API Endpoints, Dashboard Widgets, Widgets and Custom Fields without getting in the way you like to code
+
+Currently in the alpha of Version 1.0.0. 
+
+**WPExpress - A WordPress Framework for Developers** is made with love and dedication in Cancun, Mexico by [Page Carbajal](http://pagecarbajal.com)
 
