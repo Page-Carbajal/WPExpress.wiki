@@ -77,8 +77,6 @@ Ok, that was fun. Now, lets explain the methods a little.
 
 all and limit indicate how many posts should WordPress retrieve from the DataBase. As you can expect **all** indicates every post should be retrieved, while **limit** indicates the number of posts to be retrieved. 
 
-### Get posts by Taxonomy
-
 ```php
 <?php 
 use WPExpress\Query;
@@ -88,8 +86,6 @@ $fivePosts = Query::Post()->limit(5)->get();
 ```
 
 ### meta
-
-### Get posts by Taxonomy
 
 ```php
 <?php 
@@ -101,8 +97,6 @@ use WPExpress\Query;
 
 ### term
 
-### Get posts by Taxonomy
-
 ```php
 <?php 
 use WPExpress\Query;
@@ -112,8 +106,6 @@ use WPExpress\Query;
 ```
 
 ### get, get first, get last
-
-### Get posts by Taxonomy
 
 ```php
 <?php 
@@ -128,5 +120,9 @@ use WPExpress\Query;
 **Under Development**
 
 ### insert, save, delete 
+
+**Under Development**
+
+### order and orderBy
 
 **Under Development**
