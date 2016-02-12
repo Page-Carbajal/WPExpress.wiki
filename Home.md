@@ -16,7 +16,7 @@ Some how you managed to find this little project and you want to take it for a r
     - [HTML/Tags](#) **No Docs :( **
 3. **WPExpress** The Framework
     - [Post and Page](https://github.com/Page-Carbajal/WPExpress/wiki/The-Post-Class) ***Outdated documentation***
-    - [Admin/BaseSettingsPage](https://github.com/Page-Carbajal/WPExpress/wiki/The-SettingPage-Class) ***Outdated documentation***
+    - [Admin/BaseSettingsPage](https://github.com/Page-Carbajal/WPExpress/wiki/BaseSettingsPage) ***Outdated documentation***
     - [Admin/BaseMetaBox](#)  **Under Development**
     - [API/BaseAPI](#)  **Under Development**
     - [Model/BaseModel](#) **No Docs :( **
@@ -24,7 +24,7 @@ Some how you managed to find this little project and you want to take it for a r
     - [Model/BaseUser](#) **Under Development**
     - [Model/BaseUserRole](#) **Under Development**
 4. Samples
-    - [Create a Custom Post Type](https://github.com/Page-Carbajal/WPExpress/wiki/The-Post-Class) **Under Development**
+    - [Create a Custom Post Type](https://github.com/Page-Carbajal/WPExpress/wiki/Post) **Under Development**
     - [Create a WordPress Settings Page](#) **Under Development**
     - [Create a Dashboard Widget](#) **Under Development**
     - [Using Mustache with WordPress](#) **Under Development**
