@@ -55,8 +55,8 @@ $someBooks = Query::Custom('book')->meta('fieldName', 'value', 'not' )->all()->g
 <?php 
 use WPExpress\Query;
 
-// TODO: Add code here
-
+$tenPosts = Query::Post()->term('taxonomy', 'value')->get();
+$tenBooks = Query::Custom('book')->term('taxonomy', 'value')->get();
 ```
 
 ### Insert, Delete, Save
@@ -129,13 +129,4 @@ use WPExpress\Query;
 
 ### insert, save, delete 
 
-### Get posts by Taxonomy
-
-```php
-<?php 
-use WPExpress\Query;
-
-// TODO: Add code here
-
-```
-
+**Under Development**
