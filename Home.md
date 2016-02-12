@@ -7,7 +7,7 @@ Some how you managed to find this little project and you want to take it for a r
 0. [How to Install](https://github.com/Page-Carbajal/WPExpress/wiki#how-to-install)
 1. **WPExpress/Query** Database Abstractions
     - [Query](https://github.com/Page-Carbajal/WPExpress/wiki/The-Query-Class)
-    - [Taxonomy]()
+    - [Taxonomy](#)  **Under Development**
     - [User](#)  **Under Development**
     - [UserRole](#)  **Under Development**
     - [Transient](#)  **Under Development**
