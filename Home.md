@@ -12,11 +12,10 @@ Some how you managed to find this little project and you want to take it for a r
     - [UserRole](#)  **Under Development**
     - [Transient](#)  **Under Development**
 2. **WPExpress/UI** Mustache and Twig Implementation
-    - [RenderEngine]()
-    - [HTML/Tags]()
+    - [RenderEngine](#) **Under Development**
+    - [HTML/Tags](#) **Under Development**
 3. **WPExpress** The Framework
     - [Post and Page](https://github.com/Page-Carbajal/WPExpress/wiki/The-Post-Class) ***Outdated documentation***
-    - [Create a Custom Post](https://github.com/Page-Carbajal/WPExpress/wiki/The-Post-Class) ***Outdated documentation***
     - [Admin/BaseSettingsPage](https://github.com/Page-Carbajal/WPExpress/wiki/The-SettingPage-Class) ***Outdated documentation***
     - [Admin/BaseMetaBox](#)  **Under Development**
     - [API/BaseAPI](#)  **Under Development**
@@ -24,7 +23,16 @@ Some how you managed to find this little project and you want to take it for a r
     - [Model/BaseTaxonomy](#) ***Outdated documentation***
     - [Model/BaseUser](#) **Under Development**
     - [Model/BaseUserRole](#) **Under Development**
+4. Samples
+    - [Create a Custom Post Type](https://github.com/Page-Carbajal/WPExpress/wiki/The-Post-Class) **Under Development**
+    - [Create a WordPress Settings Page]() **Under Development**
     - [Create a Dashboard Widget](#) **Under Development**
+    - [Using Mustache with WordPress](#) **Under Development**
+    - [Using Twig with WordPress](#) **Under Development**
+    - [Create a MetaBoxes for Custom Post Types](#) **Under Development**
+    - [Create a WordPress API endpoint](#) **Under Development**
+    - [Add Custom Fields to User Profile](#) **Under Development**
+    - [Create Custom User Roles](#) **Under Development**
 
 
 ##How to Install
