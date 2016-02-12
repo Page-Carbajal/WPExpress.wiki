@@ -1,4 +1,6 @@
-#An abstraction layer for WP_Query
+#Query is an abstraction layer for WP_Query
+
+It makes it easier to interact with WP_Query. It also makes code much more readable.
 
 ## Use Cases
 
