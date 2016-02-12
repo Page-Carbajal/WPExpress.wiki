@@ -20,11 +20,11 @@ Some how you managed to find this little project and you want to take it for a r
     - [Admin/BaseSettingsPage](https://github.com/Page-Carbajal/WPExpress/wiki/The-SettingPage-Class) ***Outdated documentation***
     - [Admin/BaseMetaBox](#)  **Under Development**
     - [API/BaseAPI](#)  **Under Development**
-    - [Model/BaseModel]()
-    - [Model/BaseTaxonomy]()
-    - [Model/BaseUser](#)
+    - [Model/BaseModel](#) ***Outdated documentation***
+    - [Model/BaseTaxonomy](#) ***Outdated documentation***
+    - [Model/BaseUser](#) **Under Development**
     - [Model/BaseUserRole](#) **Under Development**
-    - [Create a Dashboard Widget](https://github.com/Page-Carbajal/WPExpress/wiki/The-DashboardWidget-Class) ***Outdated documentation***
+    - [Create a Dashboard Widget](#) **Under Development**
 
 
 ##How to Install
