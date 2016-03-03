@@ -1,4 +1,4 @@
-##WPExpress/Model/BaseModel
+##Create a WordPress Custom Post Type with WPExpress
 
 To create a new WordPress **Post Type** in WPExpress we need to use 2 classes. Model/BaseModel and Model/BaseModelInterface.
 
