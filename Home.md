@@ -8,31 +8,31 @@ Some how you managed to find this little project and you want to take it for a r
 1. **WPExpress/Query** Database Abstractions
     - [Query](https://github.com/Page-Carbajal/WPExpress/wiki/Query)
     - [Taxonomy](https://github.com/Page-Carbajal/WPExpress/wiki/Taxonomy)
-    - [User](#)  **Under Development**
-    - [UserRole](#)  **Under Development**
-    - [Transient](#)  **Under Development**
+    - User
+    - UserRole
+    - Tansient
 2. **WPExpress/UI** Mustache and Twig Implementation
-    - [RenderEngine](#) **No Docs :( **
-    - [HTML/Tags](#) **No Docs :( **
+    - Renderengine
+    - HTML/Tags
+    - React/Components
 3. **WPExpress** The Framework
-    - [Post and Page](https://github.com/Page-Carbajal/WPExpress/wiki/The-Post-Class) ***Outdated documentation***
-    - [Admin/BaseSettingsPage](https://github.com/Page-Carbajal/WPExpress/wiki/BaseSettingsPage) ***Outdated documentation***
-    - [Admin/BaseMetaBox](#)  **Under Development**
-    - [API/BaseAPI](#)  **Under Development**
+    - [Admin/BaseSettingsPage](https://github.com/Page-Carbajal/WPExpress/wiki/BaseSettingsPage)
+    - Admin/BaseMetaBox
+    - API/BaseAPI
     - [Model/BaseModel](https://github.com/Page-Carbajal/WPExpress/wiki/Model-BaseModel)
-    - [Model/BaseTaxonomy](#) **No Docs :( **
-    - [Model/BaseUser](#) **Under Development**
-    - [Model/BaseUserRole](#) **Under Development**
+    - Model/BaseTaxonomy
+    - Model/BaseUser
+    - Model/BaseUserRole
 4. Samples
     - [Create a Custom Post Type](https://github.com/Page-Carbajal/WPExpress/wiki/Samples---Create-Custom-Post-Type)
-    - [Create a WordPress Settings Page](#) **Under Development**
-    - [Create a Dashboard Widget](#) **Under Development**
-    - [Using Mustache with WordPress](#) **Under Development**
-    - [Using Twig with WordPress](#) **Under Development**
-    - [Create a MetaBoxes for Custom Post Types](#) **Under Development**
-    - [Create a WordPress API endpoint](#) **Under Development**
-    - [Add Custom Fields to User Profile](#) **Under Development**
-    - [Create Custom User Roles](#) **Under Development**
+    - Create a WordPress Settings Page
+    - Create a Dashboard Widget
+    - Using Mustache with WordPress
+    - Using Twig with WordPress
+    - Create a MetaBoxes for Custom Post Types
+    - Create a WordPress API endpoint
+    - Add Custom Fields to User Profile
+    - Create Custom User Roles
 
 
 ##How to Install
