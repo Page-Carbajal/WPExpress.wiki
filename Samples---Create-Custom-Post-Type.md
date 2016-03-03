@@ -27,7 +27,7 @@ To do this, just declare a filter like this one inside your **functions.php** fi
 ```php 
 function myCustomPostTypeRegistrationFunction()
 {
-    new SomeProject\Model\Book();
+    new SomeProject\Model\Book(null);
 }
 add_action( 'after_setup_theme', 'myCustomPostTypeRegistrationFunction' );
 ```
