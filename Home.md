@@ -19,7 +19,7 @@ Some how you managed to find this little project and you want to take it for a r
     - [Admin/BaseSettingsPage](https://github.com/Page-Carbajal/WPExpress/wiki/BaseSettingsPage) ***Outdated documentation***
     - [Admin/BaseMetaBox](#)  **Under Development**
     - [API/BaseAPI](#)  **Under Development**
-    - [Model/BaseModel](#) **No Docs :( **
+    - [Model/BaseModel](https://github.com/Page-Carbajal/WPExpress/wiki/BaseModel)
     - [Model/BaseTaxonomy](#) **No Docs :( **
     - [Model/BaseUser](#) **Under Development**
     - [Model/BaseUserRole](#) **Under Development**
