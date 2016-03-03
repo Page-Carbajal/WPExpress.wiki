@@ -8,7 +8,7 @@ To create a new WordPress **Post Type** in WPExpress we need to use 2 classes. M
 ```php
 <?php
 
-namespace SoftwareEngineer\Model;
+namespace SomeProject\Model;
 
 use WPExpress\Model\BaseModel;
 
@@ -27,7 +27,7 @@ To do this, just declare a filter like this one inside your **functions.php** fi
 ```php 
 function myCustomPostTypeRegistrationFunction()
 {
-    new SomeName\Book();
+    new SomeProject\Model\Book();
 }
 add_action( 'after_setup_theme', 'myCustomPostTypeRegistrationFunction' );
 ```
