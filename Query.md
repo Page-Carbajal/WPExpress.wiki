@@ -4,7 +4,7 @@ Query makes it easier to interact with WP_Query. It also makes code much more re
 
 ## Use Cases
 
-A little les conversation a little more action. 
+A little less conversation a little more action. 
 
 ### Get all posts
 
