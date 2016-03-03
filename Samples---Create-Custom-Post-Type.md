@@ -33,3 +33,15 @@ add_action( 'after_setup_theme', 'myCustomPostTypeRegistrationFunction' );
 ```
 
 Remember to include the path to the class if you are not using **composer**. 
+
+###Custom Fields
+
+So far we have managed to create a new **Custom Post Type** but we need extra information for our **Book**. Information like ISBN, Author, Price, Rating, Year Published, Edition so forth. 
+
+ISBNs are unique. There cannot be two or more books with the same ISBN. So we decide to make this a unique meta field. 
+
+Authors, on the other side, may write one or more books. So instead of using a field, we will be using a Taxonomy for this. 
+
+The rest of the information will meta values as well.
+
+**TBD**
