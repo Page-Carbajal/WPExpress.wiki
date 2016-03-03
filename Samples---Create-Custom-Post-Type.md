@@ -6,25 +6,15 @@ To create a new WordPress **Post Type** in WPExpress we need to use 2 classes. M
 
 ###Custom Post Type Declaration
 ```php
-namespace SomeName;
+<?php
 
+namespace SoftwareEngineer\Model;
 
-final class Book extends BaseModel implements BaseModelInterface
+use WPExpress\Model\BaseModel;
+
+class Book extends BaseModel
 {
-    public function __construct( $bean = null )
-    {
-        $this->setSupportedFeatures(true, true, true);
 
-        parent::__construct($bean);
-    }
-
-    public static function getPostType()
-    {
-        if( !isset( self::$postType ) ) {
-            static::$postType = 'book';
-        }
-        return static::$postType;
-    }
 }
 
 ```
