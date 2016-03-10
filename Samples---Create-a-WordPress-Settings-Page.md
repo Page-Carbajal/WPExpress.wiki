@@ -2,8 +2,8 @@ I just finished an upgrade to the WPExpress/UI project.
 
 To make my coding experience more enjoyable, I created a class called **FieldCollection** a dictionary of sorts. This class stores all of my field definitions and renders them on demand. 
 
-1. [Basic Settings Page](1-the-basic-settings-page)
-2. [Custom Template Path](2-custom-template-path)
+1. [Basic Settings Page](#1-the-basic-settings-page)
+2. [Custom Template Path](#2-custom-template-path)
 
 ###1. Basic Settings Page
 
