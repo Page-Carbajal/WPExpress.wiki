@@ -14,7 +14,7 @@ The BaseSettingsPage class is an abstract class you can extend to create your ow
 8. useMustacheTemplates
 9. useTwigTemplates
 10. fields
-11.[getOptionValue](#getoptionvaluemethod)
+11. [getOptionValue](#getoptionvaluemethod)
 12. [render](#rendermethod)
 
 ###getOptionValue method
