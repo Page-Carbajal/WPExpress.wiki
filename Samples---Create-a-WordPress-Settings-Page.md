@@ -34,7 +34,7 @@ class ThemeOptions extends BaseSettingsPage
 }
 ```
 
-**So what changed?**
+**What changed**
 
 The fields object of course. Adding options to your page is really easy. Just call the methods **addTextArea**, **addTextInput**, **addHiddenInput**, **adSelect**, **addCheckBox** or **addRadioButton**. 
 
