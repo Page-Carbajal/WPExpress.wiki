@@ -1,4 +1,4 @@
-##Class WPExpress/UI/HTML/FieldCollection
+##Class WPExpress/UI/FieldCollection
 
 The FieldCollection class helps you create a collection of HTML Field Objects **Definitions**. 
 
