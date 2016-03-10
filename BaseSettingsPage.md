@@ -13,8 +13,8 @@ The BaseSettingsPage class is an abstract class you can extend to create your ow
 7. setCustomTemplatePath
 8. useMustacheTemplates
 9. useTwigTemplates
-10. [fields](#10-fields-object)
-11. [fields](#11-fields-method)
+10. [fields object](#10-fields-object)
+11. [fields method](#11-fields-method)
 12. [getOptionValue](#12-getoptionvalue-method)
 13. [render](#13-render-method)
 
@@ -56,6 +56,7 @@ class MyPage extends BaseSettingsPage
         return $this;
     }
 }
+```
 
 The **fields** object doesn't actually build any HTML, it is a dictionary of sorts. Storing all of the field data until it needs to be rendered. 
 
