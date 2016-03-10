@@ -15,7 +15,7 @@ Think of this class as a helper for defining the HTML fields you want to use, th
 ###addTextInput
 
 ```php
-$fields = new FieldsCollection();
+$fields = new FieldCollection();
 
 $fields->addTextInput('mytext');
 $fields->addSelect('myselect');
@@ -25,14 +25,14 @@ All fields can be defined with a single property **name**, you can use methods l
 
 **Adding a custom ID on declaration
 ```php
-$fields = new FieldsCollection();
+$fields = new FieldCollection();
 
 $fields->addTextInput('mytext')->setID('my-text-1');
 ```
 
 **Adding a custom ID on two steps
 ```php
-$fields = new FieldsCollection();
+$fields = new FieldCollection();
 
 $fields->addTextInput('mytext');
 $fields->addSelect('myselect'); //If not specified ID will be made equals to name 
