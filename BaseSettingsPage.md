@@ -4,9 +4,9 @@ The BaseSettingsPage class is an abstract class you can extend to create your ow
 
 ##Public Methods
 
-1. The constructor(#1-the-constructor-method)
-2. setTopParentMenu(#2-settopparentmenu-method)
-3. registerPage(#3-registerpage-method)
+1. [The Constructor](#1-the-constructor-method)
+2. [setTopParentMenu](#2-settopparentmenu-method)
+3. [registerPage](#3-registerpage-method)
 4. [addMenuItem](#4-addmenuitem-method)
 5. [setPageTitle](#5-setpagetitle-method)
 6. [setPageDescription](#6-setpagedescription-method)
