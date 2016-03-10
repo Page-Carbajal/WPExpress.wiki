@@ -14,7 +14,7 @@ Some how you managed to find this little project and you want to take it for a r
     - Transient
 2. **WPExpress/UI** Mustache and Twig Implementation
     - BaseResources
-    - FieldCollection
+    - [FieldCollection](https://github.com/Page-Carbajal/WPExpress/wiki/FieldCollection)
     - HTMLFieldParser
     - RenderEngine
 3. **WPExpress** The Framework
