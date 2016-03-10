@@ -15,7 +15,7 @@ The BaseSettingsPage class is an abstract class you can extend to create your ow
 9. useTwigTemplates
 10. fields
 11. getOptionValue
-12. render
+12. [render](#basesettingspagerender)
 
 ###BaseSettingsPage/Render
 
