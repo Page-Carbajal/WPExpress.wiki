@@ -13,11 +13,73 @@ The BaseSettingsPage class is an abstract class you can extend to create your ow
 7. setCustomTemplatePath
 8. useMustacheTemplates
 9. useTwigTemplates
-10. fields
-11. [getOptionValue](#getoptionvaluemethod)
-12. [render](#rendermethod)
+10. [fields](#10-fields-object)
+11. [fields](#11-fields-method)
+12. [getOptionValue](#12-getoptionvalue-method)
+13. [render](#13-render-method)
 
-###getOptionValue method
+###10. fields object
+
+The Fields Object is a [WPExpress/UI/FieldCollection](https://github.com/Page-Carbajal/WPExpress-UI/wiki/FieldCollection) object. 
+
+Use this object to add your options to the Settings Page
+
+**Example**
+
+```php
+<?php 
+
+use WPExpress\Admin\BaseSettingsPage;
+
+class MyPage extends BaseSettingsPage
+{
+    public function __construct()
+    {
+        // Configuration code
+        $this->addPageOptions();
+    }
+
+    private function addPageOptions()
+    {
+        // Add a text input
+        $this->fields->addTextInput('my-text')->setID('something')->addLabel('My Text!')->setID('my-big-text');
+        // Add a select field with a label 
+        $this->fields->addSelect('my-select',array('Uno', 'Dos', 'Tres'))
+        $this->fields->addLabel('My Spanish Numero');
+        $this->fields->setID('spanish-numero');
+        // Add a text area
+        $this->fields->addTextArea('large-text')->setID('something')->addLabel('My Text!')->setID('my-big-text');
+
+        // Change the id of the text input
+        $this->fields('my-text')->setID('little-text');
+
+        return $this;
+    }
+}
+
+The **fields** object doesn't actually build any HTML, it is a dictionary of sorts. Storing all of the field data until it needs to be rendered. 
+
+***Notice*** how **$fields** can invoke methods like **setID** and **setAttribute**. This is possible because by default it assigns the properties to the last created element. If you need to change a property on a previous field you would call the **[fields method](#fields-method)**. 
+
+Visit the **[FieldCollection](https://github.com/Page-Carbajal/WPExpress-UI/wiki/FieldCollection)** page for more information. 
+
+###11. fields method
+
+This is a helper method to set the current field index and allow you to set properties to the object. 
+
+**Example**
+
+You have declared all of your options and now want to set a custom id attribute for the field **email**
+
+```php
+
+$this->fields('email')->setID('contact-us-email');
+
+```
+
+Visit the **[FieldCollection](https://github.com/Page-Carbajal/WPExpress-UI/wiki/FieldCollection)** page for more information. 
+
+###12. getOptionValue method
 
 This, is one of the most important methods on this class. 
 
@@ -30,7 +92,7 @@ echo $option->getOptionValue('my-theme-option');
 echo $option->getOptionValue('my-theme-option-2');
 ```
 
-###render method
+###13. render method
 
 This method returns the HTML output by calling WPExpress/UI/RenderEngine to render your **Settings Page**.
 
