@@ -25,7 +25,7 @@ Some how you managed to find this little project and you want to take it for a r
     - Model/BaseUserRole
 4. Samples
     - [Create a Custom Post Type](https://github.com/Page-Carbajal/WPExpress/wiki/Samples---Create-Custom-Post-Type)
-    - Create a WordPress Settings Page
+    - [Create a WordPress Settings Page](https://github.com/Page-Carbajal/WPExpress/wiki/Samples---Create-a-WordPress-Settings-Page)
     - Create a Dashboard Widget
     - Using Mustache with WordPress
     - Using Twig with WordPress
