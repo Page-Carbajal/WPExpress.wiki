@@ -41,11 +41,9 @@ The fields object of course. Adding options to your page is really easy. Just ca
 Set the attributes for the HTML output like this 
 
 ```php 
-
 $this->fields('my-text')->setAttribute('placeholder', 'Some message!');
 // Or a bunch of them at once
 $this->fields('my-text')->setAttributes( [ 'readonly' => 'readonly', 'placeholder' => 'Some Message Here!', 'data-post-id' => 12345 ] );
-
 ```
 
 ###2. Custom Template Path
