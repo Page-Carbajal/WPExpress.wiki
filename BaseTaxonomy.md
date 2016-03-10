@@ -1,4 +1,4 @@
-Taxonomy is also an abstraction layer
+##WPExpress\Model\BaseTaxonomy Class
 
 The documentation is under development as we speak :dancers: 
 
