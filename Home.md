@@ -19,7 +19,7 @@ Some how you managed to find this little project and you want to take it for a r
     - [Admin/BaseSettingsPage](https://github.com/Page-Carbajal/WPExpress/wiki/BaseSettingsPage)
     - Admin/BaseMetaBox
     - API/BaseAPI
-    - [Model/BaseModel](https://github.com/Page-Carbajal/WPExpress/wiki/Model-BaseModel)
+    - [Model/BaseModel](https://github.com/Page-Carbajal/WPExpress/wiki/BaseModel)
     - Model/BaseTaxonomy
     - Model/BaseUser
     - Model/BaseUserRole
