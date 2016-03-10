@@ -38,7 +38,7 @@ class OptionsPage extends BaseSettingsPage
     public function __construct()
     {
         parent::__construct('Theme Settings', 'manage_options');
-        $this->setPageDescription('Built with WPExpress');
+        // $this->setPageDescription('Built with WPExpress'); // Show me some loooove!
         $this->addPageOptions();
     }
 
