@@ -7,22 +7,26 @@ Some how you managed to find this little project and you want to take it for a r
 0. [How to Install](https://github.com/Page-Carbajal/WPExpress/wiki#how-to-install)
 1. **WPExpress/Query** Database Abstractions
     - [Query](https://github.com/Page-Carbajal/WPExpress/wiki/Query)
+    - Post
     - [Taxonomy](https://github.com/Page-Carbajal/WPExpress/wiki/Taxonomy)
     - User
     - UserRole
-    - Tansient
+    - Transient
 2. **WPExpress/UI** Mustache and Twig Implementation
-    - Renderengine
-    - HTML/Tags
-    - React/Components
+    - BaseResources
+    - FieldCollection
+    - HTMLFieldParser
+    - RenderEngine
 3. **WPExpress** The Framework
-    - [Admin/BaseSettingsPage](https://github.com/Page-Carbajal/WPExpress/wiki/BaseSettingsPage)
-    - Admin/BaseMetaBox
-    - API/BaseAPI
-    - [Model/BaseModel](https://github.com/Page-Carbajal/WPExpress/wiki/BaseModel)
-    - Model/BaseTaxonomy
-    - Model/BaseUser
-    - Model/BaseUserRole
+    - Admin
+        - [BaseSettingsPage](https://github.com/Page-Carbajal/WPExpress/wiki/BaseSettingsPage)
+        - BaseMetaBox
+        - BaseAPI
+    - Model
+        - [BaseModel](https://github.com/Page-Carbajal/WPExpress/wiki/BaseModel)
+        - BaseTaxonomy
+        - BaseUser
+        - BaseUserRole
 4. Samples
     - [Create a Custom Post Type](https://github.com/Page-Carbajal/WPExpress/wiki/Samples---Create-Custom-Post-Type)
     - [Create a WordPress Settings Page](https://github.com/Page-Carbajal/WPExpress/wiki/Samples---Create-a-WordPress-Settings-Page)
