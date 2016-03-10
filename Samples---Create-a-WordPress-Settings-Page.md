@@ -20,31 +20,6 @@ class ThemeOptions extends BaseSettingsPage
 
     private function addPageOptions()
     {
-        // Add a select field
-        $mySelectValue = $this->getOptionValue('my-select');
-        $this->fields->addSelect('my-select',array('Uno', 'Dos', 'Tres'))->setValue($mySelectValue)->addLabel('Select one');
-
-        // Add select field
-        $advancedList = array(
-            array( "value" => '1', "text" => "One" ),
-            array( "value" => '2', "text" => "Two" ),
-            array( "value" => '3', "text" => "Three"),
-            array( "value" => '4', "text" => "Four" ),
-        );
-
-        $advancedValue = $this->getOptionValue('my-advanced-select');
-        $this->fields->addSelect('my-advanced-select', $advancedList)->addLabel('Advance Selection Yoooo!')->setValue($advancedValue);
-
-        // Add a text area
-        $mytextValue = $this->getOptionValue('my-text');
-        $this->fields->addTextArea('my-text')->setID('something')->setValue($mytextValue);
-        $this->fields->addLabel('My Text!')->setAttributes([ "rows" => 10, "cols" => 40 ]);
-
-        return $this;
-    }
-
-    public function demo()
-    {
         // Add a text Field
         $this->fields->addTextInput('my-text')->setAttribute('placeholder', 'Change This!')->setID('my-text-1');
         $this->fields->setValue( $this->getOptionValue('my-text') );
