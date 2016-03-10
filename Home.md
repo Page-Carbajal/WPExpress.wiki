@@ -8,7 +8,7 @@ Some how you managed to find this little project and you want to take it for a r
 1. **WPExpress/Query** Database Abstractions
     - [Query](https://github.com/Page-Carbajal/WPExpress/wiki/Query)
     - Post
-    - [Taxonomy](https://github.com/Page-Carbajal/WPExpress/wiki/Taxonomy)
+    - Taxonomy
     - User
     - UserRole
     - Transient
@@ -24,7 +24,7 @@ Some how you managed to find this little project and you want to take it for a r
         - BaseAPI
     - Model
         - [BaseModel](https://github.com/Page-Carbajal/WPExpress/wiki/BaseModel)
-        - BaseTaxonomy
+        - [BaseTaxonomy](https://github.com/Page-Carbajal/WPExpress/wiki/BaseTaxonomy)
         - BaseUser
         - BaseUserRole
 4. Samples
