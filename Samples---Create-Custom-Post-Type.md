@@ -63,9 +63,11 @@ class Book extends BaseModel
     private function registerCustomFields()
     {
         $this->fields->addTextInput('ISBN')
-            ->addTextInput('Author')
+            ->addTextInput('Price')
+            ->addTextInput('Rating')
             ->addTextInput('Edition')
-            ->addTextInput('Publisher');
+            ->addTextInput('Publisher')
+            ->addTextInput('YearPublished');
     }
 }
 
