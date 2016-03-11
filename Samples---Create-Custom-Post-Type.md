@@ -27,7 +27,7 @@ To do this, just declare a filter like this one inside your **functions.php** fi
 ```php 
 function myCustomPostTypeRegistrationFunction()
 {
-    new SomeProject\Model\Book(null);
+    new SomeProject\Model\Book();
 }
 add_action( 'after_setup_theme', 'myCustomPostTypeRegistrationFunction' );
 ```
@@ -36,12 +36,40 @@ Remember to include the path to the class if you are not using **composer**.
 
 ###Custom Fields
 
-So far we have managed to create a new **Custom Post Type** but we need extra information for our **Book**. Information like ISBN, Author, Price, Rating, Year Published, Edition so forth. 
+So far we have managed to create a new **Custom Post Type** but we need extra information for our **Book**. Information like ISBN, Price, Rating, Publication Year, Edition and so forth.
 
 ISBNs are unique. There cannot be two or more books with the same ISBN. So we decide to make this a unique meta field. 
 
-Authors, on the other side, may write one or more books. So instead of using a field, we will be using a Taxonomy for this. 
+Authors are attention divas, and to keep up with their need-for-attention they tend to write more than one book. So instead of using a field, we will be using a Taxonomy for the Author. 
 
 The rest of the information will meta values as well.
 
-**TBD**
+```php 
+<?php 
+
+namespace MyPlugin\Model;
+
+use WPExpress\Model\BaseModel;
+
+class Book extends BaseModel
+{
+    public function __construct( $bean = null )
+    {
+        parent::__construct($bean);
+
+        $this->registerCustomFields();
+    }
+
+    private function registerCustomFields()
+    {
+        $this->fields->addTextInput('ISBN')
+            ->addTextInput('Author')
+            ->addTextInput('Edition')
+            ->addTextInput('Publisher');
+    }
+}
+
+```
+
+That's it. You need no more configuration.
+
