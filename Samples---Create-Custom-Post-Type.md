@@ -1,10 +1,34 @@
 ##Create a WordPress Custom Post Type with WPExpress
 
-To create a new WordPress **Post Type** in WPExpress we need to use 2 classes. Model/BaseModel and Model/BaseModelInterface.
+Before we begin. Lets talk about what is a **Custom Post Types**, why **WordPress** allows for these and what you need to create a **Custom Post Type**.
+
+A **Custom Post Type** is a customized Data Type defined within WordPress to manage more specific information. The need comes to be after the inclussion of **Custom Fields** for Posts, which were very useful and also quickly became a real pain to use. 
+
+WordPress provides you with 3 basic components for a **Custom Post Type** 
+
+- Title
+- Content and
+- Featured Image
+
+If you need extra information –Like fields for a the ISBN and Price of a Book–, you need to indicate this to WordPress. 
+
+Now imagine you have more than 10 extra fields and some of them are not related between them. They you need to manage to arrange this Data in sets that make sense.
+
+Enter **MetaBoxes**. A MetaBox in **WordPress** is a Box for **Custom Fields** –Within the DB they're called meta fields an stored in a table called **wp_postmeta**–. You use this boxes to manage the Data Sets of your **Custom Post Type**, to design its information architecture. Also to set permissions for users and other goodies. 
+
+In this section, you are going to learn how to use **WPExpress** to build the following:
+
+1. A Basic **Custom Post Type** with just Title, Content and Featured Image for fields.
+2. A **Custom Post Type** with your own set of **Custom Fields**
+3. How to group your **Custom Fields** in **MetaBoxes**
+
+### 1. Create a Basic Custom Post Type
+
+To create a **Custom Post Type in WordPress** with WPExpress we need to create a class to ***Extend*** Model\BaseModel.
 
 **BaseModel** is our base class. It contains methods that will make you love working with your **custom post type** objects.
 
-###Custom Post Type Declaration
+####Custom Post Type Declaration
 ```php
 <?php
 
@@ -34,7 +58,7 @@ add_action( 'after_setup_theme', 'myCustomPostTypeRegistrationFunction' );
 
 Remember to include the path to the class if you are not using **composer**. 
 
-###Custom Fields
+###2. Create a Custom Post Type with Custom Fields
 
 So far we have managed to create a new **Custom Post Type** but we need extra information for our **Book**. Information like ISBN, Price, Rating, Publication Year, Edition and so forth.
 
@@ -75,3 +99,16 @@ class Book extends BaseModel
 
 That's it. You need no more configuration.
 
+When you run this code, you will find that all the fields have been added to a MetaBox with the title **Book's Information**.
+
+WPExpress will evaluate your Custom Post Type code and determine you did not create a metabox for the custom data. This doesn't mean you don't need it. It just means you decided to let WPExpress deal with it. This is another example of **Convention over Configuration** in the Framework. 
+
+
+###3. Group your Custom Fields with MetaBoxes
+
+Ok. You already have a **Custom Post Type** with **Custom Fields**, but that's not enough for you, is it?.
+
+No you want the freedom to build your own information architecture. At least I assume you would. So, lets dive in. 
+ 
+
+**TBD**
