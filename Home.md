@@ -9,9 +9,6 @@ Some how you managed to find this little project and you want to take it for a r
     - [Query](https://github.com/Page-Carbajal/WPExpress/wiki/Query)
     - Post
     - Taxonomy
-    - User
-    - UserRole
-    - Transient
 2. **WPExpress/UI** Mustache and Twig Implementation
     - BaseResources
     - [FieldCollection](https://github.com/Page-Carbajal/WPExpress/wiki/FieldCollection)
@@ -20,23 +17,16 @@ Some how you managed to find this little project and you want to take it for a r
 3. **WPExpress** The Framework
     - Admin
         - [BaseSettingsPage](https://github.com/Page-Carbajal/WPExpress/wiki/BaseSettingsPage)
-        - BaseMetaBox
-        - BaseAPI
     - Model
         - [BaseModel](https://github.com/Page-Carbajal/WPExpress/wiki/BaseModel)
         - [BaseTaxonomy](https://github.com/Page-Carbajal/WPExpress/wiki/BaseTaxonomy)
-        - BaseUser
-        - BaseUserRole
 4. Samples
     - [Create a Custom Post Type](https://github.com/Page-Carbajal/WPExpress/wiki/Samples---Create-Custom-Post-Type)
     - [Create a WordPress Settings Page](https://github.com/Page-Carbajal/WPExpress/wiki/Samples---Create-a-WordPress-Settings-Page)
     - Create a Dashboard Widget
     - Using Mustache with WordPress
     - Using Twig with WordPress
-    - Create a MetaBoxes for Custom Post Types
     - Create a WordPress API endpoint
-    - Add Custom Fields to User Profile
-    - Create Custom User Roles
 
 
 ##How to Install
