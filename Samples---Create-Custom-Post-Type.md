@@ -22,7 +22,7 @@ In this section, you are going to learn how to use **WPExpress** to build the fo
 2. A **Custom Post Type** with your own set of **Custom Fields**
 3. How to group your **Custom Fields** in **MetaBoxes**
 
-### 1. Create a Basic Custom Post Type
+###1. Create a Basic Custom Post Type
 
 To create a **Custom Post Type in WordPress** with WPExpress we need to create a class to ***Extend*** Model\BaseModel.
 
@@ -91,7 +91,7 @@ class Book extends BaseModel
             ->addTextInput('Rating')
             ->addTextInput('Edition')
             ->addTextInput('Publisher')
-            ->addTextInput('YearPublished');
+            ->addTextInput('PublicationYear');
     }
 }
 
@@ -99,9 +99,9 @@ class Book extends BaseModel
 
 That's it. You need no more configuration.
 
-When you run this code, you will find that all the fields have been added to a MetaBox with the title **Book's Information**.
+When you run this code, you will find that all the fields have been added to a MetaBox with the title **Properties for Book**.
 
-WPExpress will evaluate your Custom Post Type code and determine you did not create a metabox for the custom data. This doesn't mean you don't need it. It just means you decided to let WPExpress deal with it. This is another example of **Convention over Configuration** in the Framework. 
+If not defined. A meta box will be created for you to accommodate all of your custom fields.
 
 
 ###3. Group your Custom Fields with MetaBoxes
@@ -109,6 +109,65 @@ WPExpress will evaluate your Custom Post Type code and determine you did not cre
 Ok. You already have a **Custom Post Type** with **Custom Fields**, but that's not enough for you, is it?.
 
 No you want the freedom to build your own information architecture. At least I assume you would. So, lets dive in. 
- 
 
-**TBD**
+```php
+namespace MyPlugin\Model;
+
+
+use WPExpress\Model\BaseModel;
+
+
+class Book extends BaseModel
+{
+
+    public function __construct( $bean = null )
+    {
+        parent::__construct($bean);
+
+        $this->registerCustomFields();
+    }
+
+    private function registerCustomFields()
+    {
+        $this->fields->addTextInput('ISBN')->addLabel('#ISBN')
+            ->addTextInput('Price')
+            ->addTextInput('Rating')
+            ->addTextInput('Link')
+            ->addTextInput('Edition')
+            ->addTextInput('Publisher')
+            ->addTextInput('Publication Year');
+
+        $this->metaBoxes->add('Marketing Data')->setFields(array( 'Price', 'Rating', 'Link' ));
+
+        $this->metaBoxes->add('Editorial Information')->setFields(array( 'ISBN', 'Edition', 'Publisher', 'Publication Year'))->disableAjaxUpdate();
+    }
+
+}
+```
+
+Just as the FieldCollection, BaseModel also features a handful MetaBoxCollection instantiated through the property **metaBoxes**.
+
+There's no limit to the number of meta boxes you can create. Although, it is your responsibility to indicate the order of the fields.
+
+The **MetaBoxCollection** and **FieldCollection** are very basic dictionaries used to give you an easy way to define the architecture information.
+
+##Observations
+
+All data saving and loading is handled by the **BaseModel** class. If you need to know because, well you want to, here is how it works.
+
+###Data Loading
+
+All fields are stored as an array in a single meta field linked to your post. The **meta_key** for the **wp_postmeta** table is **__wex_fields**. 
+
+If you locate the **renderFields** method on **BaseModel** class. You will see a method call to **loadFieldValues**. This protected method will execute **get_post_meta** and load your fields with the correct data. 
+
+
+###Data Saving
+
+**WPExpress** 1.3.0 can only save data on post. Further releases will implement Asynchronous methods for saving data. 
+
+When you click update or save on the **WordPress** edit screen we hook the **BaseModel** method **saveFieldValues** to the filter **save_post**.
+
+What happens next is quite simple, we look for the fields, get the values and store such values on the DB.
+
+If you have any more questions drop me a line at [twitter](http://twitter.com/iaaxpage)
