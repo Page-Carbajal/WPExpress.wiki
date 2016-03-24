@@ -79,4 +79,4 @@ This Frameworks and tools allow me to develop beautiful code faster. They help u
 
 Currently in the alpha of Version 1.0.0. 
 
-**WPExpress - A WordPress Framework for Developers** is made with love and dedication in Cancun, Mexico by [Page Carbajal](http://pagecarbajal.com)
+**WPExpress - A [WordPress Framework for Developers](https://github.com/Page-Carbajal/WPExpress)** is made with love and dedication in Cancun, Mexico by [Page Carbajal](http://pagecarbajal.com)
