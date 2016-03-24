@@ -97,7 +97,9 @@ class Book extends BaseModel
 
 ```
 
-That's it. You need no more configuration.
+**That's it. You need no more configuration.**
+
+![WPExpress - Default Metabox](http://pagecarbajal.com/wp-content/uploads/2016/03/1-default-metabox.jpg)
 
 When you run this code, you will find that all the fields have been added to a MetaBox with the title **Properties for Book**.
 
@@ -150,6 +152,12 @@ Just as the FieldCollection, BaseModel also features a handful MetaBoxCollection
 There's no limit to the number of meta boxes you can create. Although, it is your responsibility to indicate the order of the fields.
 
 The **MetaBoxCollection** and **FieldCollection** are very basic dictionaries used to give you an easy way to define the architecture information.
+
+**This is how your Custom Meta boxes look**
+
+![WPExpress - custom metaboxes](http://pagecarbajal.com/wp-content/uploads/2016/03/2-custom-metaboxes.jpg)
+
+
 
 ##Observations
 
