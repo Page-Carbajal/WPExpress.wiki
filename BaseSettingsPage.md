@@ -2,7 +2,7 @@
 
 The BaseSettingsPage class is an abstract class you can extend to create your own custom Settings Pages in WordPress.
 
-**Important**: I am currently working on the methods for ***autoloading values***. Current code will still work. But as of version 1.5.0 it's recommended not to use the `fields->setValue` method, unless you absolutely need to.
+**Important**: I am currently working on the code for ***autoloading values***. Current code will still work. But as of version 1.5.0 it's recommended not to use the `fields->setValue` method, unless you absolutely need to.
 
 ##Public Methods
 
