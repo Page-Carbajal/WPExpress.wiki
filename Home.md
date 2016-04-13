@@ -1,6 +1,8 @@
 ##Welcome to the WPExpress wiki!
 
-Some how you managed to find this little project and you want to take it for a ride. First of all thank you for your interest, I hope you like what you find here.. 
+###A [WordPress Framework for Developers](https://github.com/Page-Carbajal/WPExpress)###
+
+Some how you managed to find this little project and you want to take it for a ride. First of all thank you for your interest, I hope you like what you find here. 
 
 ##Contents
 
