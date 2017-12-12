@@ -1,10 +1,10 @@
-##Class WPExpress\Admin\BaseSettingsPage
+## Class WPExpress\Admin\BaseSettingsPage
 
 The BaseSettingsPage class is an abstract class you can extend to create your own custom Settings Pages in WordPress.
 
 **Important**: I am currently working on the code for ***autoloading values***. Current code will still work. But as of version 1.5.0 it's recommended not to use the `fields->setValue` method, unless you absolutely need to.
 
-##Public Methods
+## Public Methods
 
 1. [The Constructor](#1-the-constructor-method)
 2. [setTopParentMenu](#2-settopparentmenu-method)
@@ -20,7 +20,7 @@ The BaseSettingsPage class is an abstract class you can extend to create your ow
 12. [getOptionValue](#12-getoptionvalue-method)
 13. [render](#13-render-method)
 
-###1. The Constructor method
+### 1. The Constructor method
 
 Following **Convention Over Configuration** the **User Capabilities**, **Top Parent Menu**, **Page Slug** and the **Templates Path** are pre-configured for you. 
 
@@ -51,7 +51,7 @@ class OptionsPage extends BaseSettingsPage
 }
 ```
 
-###2. setTopParentMenu method
+### 2. setTopParentMenu method
 
 **Very important**. 
 
@@ -73,15 +73,15 @@ To change the location of your page indicate one of the following options:
 $this->setTopParentMenu('theme');
 ```
 
-###3. registerPage method
+### 3. registerPage method
 
 This method creates the menu and registers the render filter. Call it only if you are not using the **parent::__construct** method.
 
-###4. addMenuItem method
+### 4. addMenuItem method
 
 This method registers the action that will render your **Settings Page**. You do not need to call it. 
 
-###5. setPageTitle method
+### 5. setPageTitle method
 
 Set the title for your **Settings Page**.
 
@@ -89,7 +89,7 @@ Set the title for your **Settings Page**.
 $this->setPageTitle('My Awesome Theme Settings');
 ```
 
-###6. setPageDescription method
+### 6. setPageDescription method
 
 This is a very simple method. It allows you to set a description message for your **Settings Page**.
 
@@ -97,7 +97,7 @@ This is a very simple method. It allows you to set a description message for you
 $this->setPageDescription('Built with WPExpress');
 ```
 
-###7. setCustomTemplatePath method
+### 7. setCustomTemplatePath method
 
 Use this method to indicate the name of your templates folder. 
 
@@ -109,7 +109,7 @@ The RenderEngine will try to create **cache** directories inside the **mustache*
 $this->setCustomTemplatePath( get_stylesheet_directory() . "/templates" );
 ```
 
-###8. useMustacheTemplates method 
+### 8. useMustacheTemplates method 
 
 This method indicates your **Settings Page** you are working with mustache files to render the HTML.
 
@@ -119,7 +119,7 @@ $this-> useMustacheTemplates();
 
 The class BaseSettingsPage **defaults** to mustache.
 
-###9. useTwigTemplates method
+### 9. useTwigTemplates method
 
 This method is same as the previous one, it indicates your **Settings Page** to use twig templates instead of mustache. 
 
@@ -127,7 +127,7 @@ This method is same as the previous one, it indicates your **Settings Page** to 
 $this-> useTwigTemplates();
 ```
 
-###10. fields object
+### 10. fields object
 
 The Fields Object is a [WPExpress/UI/FieldCollection](https://github.com/Page-Carbajal/WPExpress-UI/wiki/FieldCollection) object. 
 
@@ -173,7 +173,7 @@ The **fields** object doesn't actually build any HTML, it is a dictionary of sor
 
 Visit the **[FieldCollection](https://github.com/Page-Carbajal/WPExpress-UI/wiki/FieldCollection)** page for more information. 
 
-###11. fields method
+### 11. fields method
 
 This is a helper method to set the current field index and allow you to set properties to the object. 
 
@@ -189,7 +189,7 @@ $this->fields('email')->setID('contact-us-email');
 
 Visit the **[FieldCollection](https://github.com/Page-Carbajal/WPExpress-UI/wiki/FieldCollection)** page for more information. 
 
-###12. getOptionValue method
+### 12. getOptionValue method
 
 This, is one of the most important methods on this class. 
 
@@ -202,7 +202,7 @@ echo $option->getOptionValue('my-theme-option');
 echo $option->getOptionValue('my-theme-option-2');
 ```
 
-###13. render method
+### 13. render method
 
 This method returns the HTML output by calling WPExpress/UI/RenderEngine to render your **Settings Page**.
 
