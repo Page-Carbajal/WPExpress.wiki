@@ -1,10 +1,10 @@
-##Welcome to the WPExpress wiki!
+## Welcome to the WPExpress wiki!
 
-###A [WordPress Framework for Developers](https://github.com/Page-Carbajal/WPExpress)###
+### A [WordPress Framework for Developers](https://github.com/Page-Carbajal/WPExpress)
 
 This project is a set of components –libraries– which can be used together or apart to extend **WordPress** functionality. It implements composer to manage dependencies and is 100% open source under the GPL License. 
 
-##Contents
+## Contents
 
 0. [How to Install](https://github.com/Page-Carbajal/WPExpress/wiki#how-to-install)
 1. **WPExpress/Query** Database Abstractions
@@ -31,9 +31,9 @@ This project is a set of components –libraries– which can be used together o
     - Create a WordPress API endpoint
 
 
-##How to Install
+## How to Install
 
-###Using composer
+### Using composer
 
 If you already have a composer enabled project just run this command from your terminal.
 
@@ -47,7 +47,7 @@ Remember to run the `composer dump-autoload -o` command to update your classmap.
 
 You are ready to use **WPExpress**
 
-##Why another WordPress Framework?
+## Why another WordPress Framework?
 
 **WordPress** is awesome. It powers 20% of the websites in the world and is probably the best known CMS. The community is huge and you can get support in a variety of places. 
 
