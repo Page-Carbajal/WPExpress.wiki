@@ -5,7 +5,7 @@ To make my coding experience more enjoyable, I created a class called **FieldCol
 1. [Basic Settings Page](#1-the-basic-settings-page)
 2. [Custom Template Path](#2-custom-template-path)
 
-###1. Basic Settings Page
+### 1. Basic Settings Page
 
 ```php
 class ThemeOptions extends BaseSettingsPage
@@ -46,7 +46,7 @@ $this->fields('my-text')->setAttribute('placeholder', 'Some message!');
 $this->fields('my-text')->setAttributes( [ 'readonly' => 'readonly', 'placeholder' => 'Some Message Here!', 'data-post-id' => 12345 ] );
 ```
 
-###2. Custom Template Path
+### 2. Custom Template Path
 
 **Being Developed!**
 
